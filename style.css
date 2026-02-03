@@ -1,0 +1,15 @@
+.container{
+    background-color: orange;
+    width: 400px;
+    height: 50px;
+}
+.white{
+    background-color: white;
+    width: 400px;
+    height: 50px;
+}
+.green{
+    background-color: green;
+    width: 400px;
+    height: 50px;
+}
